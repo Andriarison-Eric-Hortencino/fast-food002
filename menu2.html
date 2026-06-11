@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Menu - Tsena Casher</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#d62828;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+nav{
+    background:#222;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.titre{
+    text-align:center;
+    margin:40px 20px;
+}
+
+.titre h2{
+    color:#d62828;
+    margin-bottom:10px;
+}
+
+.menu{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+    margin-bottom:40px;
+}
+
+.carte{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.carte img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.info{
+    padding:20px;
+}
+
+.info h3{
+    color:#d62828;
+    margin-bottom:10px;
+}
+
+.prix{
+    color:green;
+    font-size:22px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍔 Menu Tsena Casher</h1>
+    <p>Découvrez nos délicieux plats</p>
+</header>
+
+<nav>
+    <a href="web.html">🏠 Accueil</a>
+    <a href="menu2.html">🍽️ Menu</a>
+    <a href="gale.html">🖼️ Galerie</a>
+    <a href="reser.html">📅 Réservation</a>
+    <a href="contact.html">📞 Contact</a>
+</nav>
+
+<section class="titre">
+    <h2>Nos spécialités</h2>
+    <p>
+        Des repas savoureux préparés avec des ingrédients frais et de qualité.
+    </p>
+    <br>
+    <h2>(Strictement sans porc)</h2>
+</section>
+
+<section class="menu">
+
+    <div class="carte">
+        <img src="burger.jpeg" alt="Burger">
+        <div class="info">
+            <h3>🍔 Cheese Burger</h3>
+            <p>Burger avec steak, fromage, salade et sauce spéciale.</p>
+            <div class="prix">12 000 Ar</div>
+        </div>
+    </div>
+
+    <div class="carte">
+        <img src="chicken.jpg" alt="Chicken Burger">
+        <div class="info">
+            <h3>🍗 Chicken Burger</h3>
+            <p>Poulet croustillant, salade fraîche et sauce maison.</p>
+            <div class="prix">15 000 Ar</div>
+        </div>
+    </div>
+
+    <div class="carte">
+        <img src="frite.jpeg" alt="Frites">
+        <div class="info">
+            <h3>🍟 Frites Croustillantes</h3>
+            <p>Frites dorées et croustillantes.</p>
+            <div class="prix">5 000 Ar</div>
+        </div>
+    </div>
+
+    <div class="carte">
+        <img src="nugget.jpg" alt="Nuggets">
+        <div class="info">
+            <h3>🍗 Nuggets</h3>
+            <p>Morceaux de poulet panés servis chauds.</p>
+            <div class="prix">8 000 Ar</div>
+        </div>
+    </div>
+
+    <div class="carte">
+        <img src="boisson.jpeg" alt="Boisson">
+        <div class="info">
+            <h3>🥤 Boissons Fraîches</h3>
+            <p>Coca-Cola, Fanta, Sprite, Eau minérale.</p>
+            <div class="prix">3 000 Ar à 6 000 Ar</div>
+            <p> 🍸Jus naturel.</p>
+            <div class="prix">500 Ar à 5 000 Ar</div>
+        </div>
+    </div>
+
+    <div class="carte">
+        <img src="pizza.jpeg" alt="Pizza">
+        <div class="info">
+            <h3>🍕 Pizza Maison</h3>
+            <p>Pizza généreuse préparée avec des ingrédients frais.</p>
+            <div class="prix">20 000 Ar</div>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Tsena Casher - Andrainjato, Fianarantsoa
+</footer>
+
+</body>
+</html>

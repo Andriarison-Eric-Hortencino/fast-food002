@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Réservation - Tsena Casher</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#d62828;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+nav{
+    background:#222;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.hero{
+    text-align:center;
+    padding:40px;
+}
+
+.hero h2{
+    color:#d62828;
+    margin-bottom:10px;
+}
+
+.hero p{
+    color:#555;
+}
+
+.formulaire{
+    width:70%;
+    margin:30px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.formulaire h3{
+    text-align:center;
+    color:#d62828;
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    width:100%;
+    margin-top:20px;
+    padding:15px;
+    background:#d62828;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#a4161a;
+}
+
+.info{
+    width:60%;
+    margin:20px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.info h3{
+    color:#d62828;
+    margin-bottom:10px;
+}
+
+.info p{
+    margin:8px 0;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>📅 Réservation</h1>
+    <p>Réservez votre table chez Tsena Casher</p>
+</header>
+
+<nav>
+    <a href="web.html">🏠 Accueil</a>
+    <a href="menu.html">🍽️ Menu</a>
+    <a href="galerie.html">🖼️ Galerie</a>
+    <a href="reservation.html">📅 Réservation</a>
+    <a href="contact.html">📞 Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Réservez votre table dès maintenant</h2>
+
+    <p>
+        Nous vous accueillons dans un cadre chaleureux à Andrainjato,
+        Fianarantsoa. Réservez votre place en quelques secondes.
+    </p>
+</section>
+
+
+<img src="13a.jpg" alt="jpg"
+style="width:100%; height:300px; object-fit:cover;">
+
+
+<div class="formulaire">
+
+    <h3>Formulaire de réservation</h3>
+
+    <form>
+
+        <label>Nom</label>
+        <input type="text" placeholder="Votre nom" required>
+
+        <label>Prénom</label>
+        <input type="text" placeholder="Votre prénom" required>
+
+        <label>Téléphone</label>
+        <input type="tel" placeholder="+261 XX XX XXX XX" required>
+
+        <label>Nombre de personnes</label>
+        <select required>
+            <option>1 personne</option>
+            <option>2 personnes</option>
+            <option>3 personnes</option>
+            <option>4 personnes</option>
+            <option>5 personnes</option>
+            <option>6 personnes ou plus</option>
+        </select>
+
+        <label>Date</label>
+        <input type="date" required>
+
+        <label>Heure</label>
+        <input type="time" required>
+
+        <label>Message (facultatif)</label>
+        <textarea placeholder="Informations supplémentaires..."></textarea>
+
+        <button type="submit">
+            Réserver maintenant
+        </button>
+
+    </form>
+
+</div>
+
+<div class="info">
+
+    <h3>Informations pratiques</h3>
+
+    <p>📍 Adresse : Andrainjato, Fianarantsoa</p>
+
+    <p>📞 Téléphone : +261 34 19 340 77</p>
+
+    <p>🕒 Horaires : 08h00 à 20h00</p>
+
+    <p>👥 Capacité : 50 personnes</p>
+
+    <p>
+        ✅ Après votre réservation, notre équipe vous contactera
+        pour confirmer votre table.
+    </p>
+
+</div>
+
+<footer>
+    © 2026 Tsena Casher - Tous droits réservés
+</footer>
+
+</body>
+</html>

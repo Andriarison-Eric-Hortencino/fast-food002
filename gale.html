@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Galerie - Tsena Casher</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#d62828;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+nav{
+    background:#222;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.titre{
+    text-align:center;
+    margin:40px 20px;
+}
+
+.titre h2{
+    color:#d62828;
+    margin-bottom:10px;
+}
+
+.titre p{
+    color:#555;
+}
+
+.galerie{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+    padding-bottom:40px;
+}
+
+.photo{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.photo img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    transition:0.5s;
+}
+
+.photo img:hover{
+    transform:scale(1.08);
+}
+
+.description{
+    padding:15px;
+    text-align:center;
+}
+
+.description h3{
+    color:#d62828;
+    margin-bottom:10px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>🖼️ Galerie Tsena Casher</h1>
+    <p>Découvrez nos plats et notre restaurant</p>
+</header>
+
+<nav>
+    <a href="web.html">🏠 Accueil</a>
+    <a href="menu2.html">🍽️ Menu</a>
+    <a href="gale.html">🖼️ Galerie</a>
+    <a href="reser.html">📅 Réservation</a>
+    <a href="contact.html">📞 Contact</a>
+</nav>
+
+<section class="titre">
+    <h2>Nos spécialités en images</h2>
+    <p>
+        Chez Tsena Casher, nous préparons chaque plat avec soin
+        afin de vous offrir une expérience gourmande et conviviale.
+    </p>
+</section>
+
+<section class="galerie">
+
+    <div class="photo">
+        <img src="burger.jpeg" alt="Burger">
+        <div class="description">
+            <h3>🍔 Burger Maison</h3>
+            <p>Un délicieux burger préparé avec des ingrédients frais.</p>
+        </div>
+    </div>
+
+    <div class="photo">
+        <img src="frite.jpeg" alt="Frites">
+        <div class="description">
+            <h3>🍟 Frites Croustillantes</h3>
+            <p>Des frites dorées et croustillantes à souhait.</p>
+        </div>
+    </div>
+
+    <div class="photo">
+        <img src="boisson.jpeg" alt="Boisson">
+        <div class="description">
+            <h3>🥤 Boissons Fraîches</h3>
+            <p>Une sélection de boissons pour accompagner votre repas.</p>
+        </div>
+    </div>
+
+    <div class="photo">
+        <img src="abd.png" alt="Restaurant">
+        <div class="description">
+            <h3>🏠 Salle du Restaurant</h3>
+            <p>Un cadre agréable pour partager un bon moment.</p>
+        </div>
+    </div>
+
+    <div class="photo">
+        <img src="16a.jpg" alt="Façade">
+        <div class="description">
+            <h3>📍 Tsena Casher</h3>
+            <p>Notre restaurant situé à Andrainjato, Fianarantsoa.</p>
+        </div>
+    </div>
+
+    <div class="photo">
+        <img src="4a.jpg" alt="Menu">
+        <div class="description">
+            <h3>🍽️ Nos Menus</h3>
+            <p>Des repas savoureux à des prix accessibles.</p>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Tsena Casher - Fast Food Andrainjato Fianarantsoa
+</footer>
+
+</body>
+</html>
